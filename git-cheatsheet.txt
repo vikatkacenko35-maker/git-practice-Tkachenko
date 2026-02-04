@@ -1,0 +1,64 @@
+# Основные команды
+
+### git version - Если Git установлен корректно, в терминале отобразится его версия
+
+```
+git config --global user.name "ваш_ник"
+git config --global user.email "ваша_почта@yandex.ru"
+```
+- данные используются для подписи коммитов.
+
+### cd "папка" - переход в папку
+
+### mkdir "папка" - создание папки
+### touch "файл" - создание файла
+
+
+### ls - проверка содержимого
+
+### pwd - проверяет путь
+
+### git init - инициализация
+
+### git status - состояние репозитория
+
+### git add - добавляет файлы в проект
+
+### git commit
+
+### git log -  показ истории коммитов в текущей ветке
+
+### git push - пушит все
+
+Пример пуша другой ветки из лабы:
+```
+git push --set-upstream origin new-feature
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (9/9), 63.33 KiB | 31.67 MiB/s, done.
+Total 9 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/vikatkacenko35-maker/git-practice-Tkachenko.git
+ * [new branch]      new-feature -> new-feature
+branch 'new-feature' set up to track 'origin/new-feature'.
+```
+
+### git checkout -b new-feature  - Создание новой ветки с переключением
+
+### git branch - Просмотр всех веток
+# Создание и переключение
+```
+git switch -c feature
+```
+# Переключение на существующую ветку
+```
+git switch ветка
+```
+# Переключение на предыдущую ветку
+```
+git switch -
+```
+### git branch -d hotfix - Удаляем ветку командой
+
+### git fetch --prune -  актуальное состояние сервера
